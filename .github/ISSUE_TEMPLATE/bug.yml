@@ -1,0 +1,19 @@
+name: Bug
+description: Something in Hoppla works wrong or looks broken.
+type: Bug
+projects: ["HopplaGroup/11"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: |
+        Write what you can, in English. Skipping a point is fine.
+        1. Where: app, website or admin; which page and which part of it, with the link if you have it
+        2. Steps: what you did, in order, with real values (ride, user, booking)
+        3. What happens
+        4. What should happen
+        5. Screenshot or video (drag it here)
+        6. Phone or computer, Georgian or English
+    validations:
+      required: true

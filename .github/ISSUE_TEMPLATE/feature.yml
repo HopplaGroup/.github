@@ -1,0 +1,16 @@
+name: Feature
+description: An idea or a new thing Hoppla could do.
+type: Feature
+projects: ["HopplaGroup/11"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: |
+        Write what you can, in English. Skipping a point is fine.
+        1. The idea, in a few sentences
+        2. Who it is for and what problem it solves
+        3. Examples from other apps, links, screenshots
+    validations:
+      required: true

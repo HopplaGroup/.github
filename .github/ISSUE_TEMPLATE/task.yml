@@ -1,0 +1,17 @@
+name: Task
+description: Something to build, change or check.
+type: Task
+projects: ["HopplaGroup/11"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: |
+        Write what you can, in English. Skipping a point is fine.
+        1. What should change, for whom, and where (app, website, admin, backend)
+        2. Why: the problem it solves or who asked for it
+        3. Done when: how anyone can check it works
+        4. Links, files, screenshots
+    validations:
+      required: true
